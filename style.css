@@ -1,0 +1,34 @@
+body{
+    padding: 0px;
+    margin: 0px;
+}
+.container{
+    width: auto;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    
+}
+.text-block{
+    width: 30%;
+    height: 100vh;
+}
+.img-block{
+    width: 50%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+
+}
+img{
+    width: 600px;
+    height: 600px;
+}
+button{
+    background-color: orangered;
+    width: 100px;
+    height: 40px;
+    border-radius: 5px;
+    padding: 10px;
+}
+
